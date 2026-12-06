@@ -1,0 +1,18 @@
+LIBRARY CLibCore
+EXPORTS
+    CLib_Version
+    CLib_OpenW
+    CLib_Close
+    CLib_EntryCount
+    CLib_EntryInfo
+    CLib_ReadEntryByIndex
+    CLib_ReadEntryByName
+    CLib_ZipReadEntryMem
+    CLib_PackW
+    CLib_ExtractAllW
+    CLib_FreeMem
+    CLib_Pack
+    CLib_Extract
+    CLib_ReadInfoInMem
+    CLib_ReadFileInMem
+    CLib_FreeString
